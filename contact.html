@@ -14,6 +14,15 @@
 <!-- Links this HTML page to the external CSS stylesheet -->
 <link href="styles/contactstyles.css" rel="stylesheet">
 
+<!-- Leaflet CSS stylesheet for displaying the interactive map -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+<!-- Leaflet JavaScript library -->
+<script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- Custom JavaScript file for the WonderStay map -->
+<script defer src="scripts/mapapi.js"></script>
+
 </head>
 <body>
 
@@ -87,6 +96,24 @@
             Bed & Breakfast!
     </p>
   
+  
+	<!-- Location Map Section -->
+	<section class="location-map">
+  
+		<!-- Heading for the interactive map -->
+		<h3>Find WonderStay</h3>
+	
+		<!-- Brief description of the location -->
+		<p>
+			Visit WonderStay Bed & Breakfast at 123 Wonder Lane in Amarillo, Texas.
+		</p>
+	
+		<!-- Container where the interactive Leaflet map will appear -->
+		<div id="map"></div>
+	
+	</section>
+	<!-- End of Location Map Section -->
+	
   </main>
   
   <!-- Footer containing copyright information and contact information -->

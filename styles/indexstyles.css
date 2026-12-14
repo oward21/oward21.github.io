@@ -76,16 +76,24 @@ nav ul { list-style-type: none;
 /* Adds spacing and bold text to navigation items */
 nav li { padding-bottom: 5px;
        font-weight: bold;
+	   font-family: Arial, sans-serif;
+	   font-size: 16px;
 }
 
 /* Removes the underline from navigation links */
 nav a { text-decoration: none; }
-/* Color of navigation links before they are visited */
-nav a:link { color: #B96F43; }
-/* Color of navigation links after they have been visited */
-nav a:visited{ color: #B96F43; }
+/* Color of navigation links before and after visited */
+nav a:link, 
+nav a:visited {
+	color: #B96F43;
+	text-decoration: none;
+}
+
 /* Color of navigation links when the mouse is over them */
-nav a:hover { color: #D0A85C; }
+nav a:hover {
+	color: #D0A85C;
+	text-decoration: none;
+}
 
 /* Styles the main content area */
 main { background-color: #542C35;
